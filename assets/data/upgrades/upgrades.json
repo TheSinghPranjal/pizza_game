@@ -1,0 +1,196 @@
+[
+ {
+  "id": "oven_speed",
+  "name": "Hotter Oven",
+  "text": "Pizzas bake faster",
+  "icon": "flame",
+  "unlockDay": 3,
+  "costs": [
+   80,
+   200,
+   450
+  ],
+  "effects": [
+   1.0,
+   1.15,
+   1.3,
+   1.5
+  ]
+ },
+ {
+  "id": "oven_slots",
+  "name": "Wider Oven",
+  "text": "Pizzas each oven can hold",
+  "icon": "flame",
+  "unlockDay": 12,
+  "costs": [
+   350
+  ],
+  "effects": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "oven_count",
+  "name": "Extra Oven",
+  "text": "Ovens in your kitchen",
+  "icon": "flame",
+  "unlockDay": 20,
+  "costs": [
+   500,
+   1400
+  ],
+  "effects": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "dough",
+  "name": "Marble Worktop",
+  "text": "Dough rolls out faster",
+  "icon": "upgrade",
+  "unlockDay": 4,
+  "costs": [
+   60,
+   160,
+   380
+  ],
+  "effects": [
+   1.0,
+   1.3,
+   1.6,
+   2.0
+  ]
+ },
+ {
+  "id": "grater",
+  "name": "Super Grater",
+  "text": "More cheese from each block",
+  "icon": "upgrade",
+  "unlockDay": 5,
+  "costs": [
+   70,
+   180,
+   400
+  ],
+  "effects": [
+   1.0,
+   1.3,
+   1.6,
+   2.0
+  ]
+ },
+ {
+  "id": "knife",
+  "name": "Sharper Knives",
+  "text": "Fewer chops for each ingredient",
+  "icon": "upgrade",
+  "unlockDay": 7,
+  "costs": [
+   70,
+   180,
+   400
+  ],
+  "effects": [
+   1.0,
+   1.25,
+   1.6,
+   2.0
+  ]
+ },
+ {
+  "id": "sauce",
+  "name": "Copper Pot",
+  "text": "Extra servings from each pot",
+  "icon": "upgrade",
+  "unlockDay": 8,
+  "costs": [
+   80,
+   200,
+   420
+  ],
+  "effects": [
+   0,
+   1,
+   2,
+   4
+  ]
+ },
+ {
+  "id": "storage",
+  "name": "Bigger Bowls",
+  "text": "Extra room for prepared food",
+  "icon": "bag",
+  "unlockDay": 10,
+  "costs": [
+   90,
+   220,
+   480
+  ],
+  "effects": [
+   0,
+   8,
+   16,
+   28
+  ]
+ },
+ {
+  "id": "assembly",
+  "name": "Quick Hands",
+  "text": "Pieces placed with each helper tap",
+  "icon": "wand",
+  "unlockDay": 11,
+  "costs": [
+   100,
+   260,
+   520
+  ],
+  "effects": [
+   1,
+   2,
+   3,
+   8
+  ]
+ },
+ {
+  "id": "decor",
+  "name": "Cosy Corner",
+  "text": "Guests wait longer and tip more",
+  "icon": "heart",
+  "unlockDay": 6,
+  "costs": [
+   100,
+   250,
+   550,
+   1100
+  ],
+  "effects": [
+   1.0,
+   1.08,
+   1.16,
+   1.25,
+   1.35
+  ]
+ },
+ {
+  "id": "kitchen",
+  "name": "Chef's Kitchen",
+  "text": "Signature recipes for Relaxed and Time modes",
+  "icon": "trophy",
+  "unlockDay": 40,
+  "costs": [
+   600,
+   1200,
+   2000
+  ],
+  "effects": [
+   0,
+   1,
+   2,
+   3
+  ]
+ }
+]

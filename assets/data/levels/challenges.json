@@ -1,0 +1,2148 @@
+[
+ {
+  "id": "challenge_1",
+  "number": 1,
+  "name": "Cheese Dash",
+  "focus": "Four cheese pizzas, against the clock",
+  "unlockDay": 6,
+  "ovens": 1,
+  "maxWaiting": 3,
+  "patienceMs": 280000,
+  "limitedStock": false,
+  "targetCoins": 33,
+  "twoStarCoins": 48,
+  "threeStarCoins": 60,
+  "timeGoalMs": 300000,
+  "objective": {
+   "type": "fast",
+   "value": 300,
+   "text": "Finish within 5:00",
+   "reward": 40
+  },
+  "ingredients": [
+   "mozzarella",
+   "tomato_sauce",
+   "dough"
+  ],
+  "stations": [
+   "cheese",
+   "cutting",
+   "dough",
+   "oven",
+   "sauce"
+  ],
+  "rawStock": {
+   "dough": 7,
+   "tomato_sauce": 2,
+   "mozzarella": 4
+  },
+  "preparedStock": {},
+  "orders": [
+   {
+    "customer": "hazel",
+    "recipe": "classic_cheese",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 15,
+    "arrivalMs": 1500
+   },
+   {
+    "customer": "fern",
+    "recipe": "classic_cheese",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 15,
+    "arrivalMs": 14766
+   },
+   {
+    "customer": "puddle",
+    "recipe": "classic_cheese",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 15,
+    "arrivalMs": 28218
+   },
+   {
+    "customer": "pip",
+    "recipe": "classic_cheese",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 15,
+    "arrivalMs": 45261
+   }
+  ]
+ },
+ {
+  "id": "challenge_2",
+  "number": 2,
+  "name": "Steady Paws",
+  "focus": "Make every Margherita perfect",
+  "unlockDay": 10,
+  "ovens": 1,
+  "maxWaiting": 3,
+  "patienceMs": 420000,
+  "limitedStock": false,
+  "targetCoins": 33,
+  "twoStarCoins": 48,
+  "threeStarCoins": 60,
+  "timeGoalMs": null,
+  "objective": {
+   "type": "perfect",
+   "value": 3,
+   "text": "Serve 3 perfect pizzas",
+   "reward": 50
+  },
+  "ingredients": [
+   "tomato",
+   "basil",
+   "mozzarella",
+   "tomato_sauce",
+   "dough"
+  ],
+  "stations": [
+   "cheese",
+   "cutting",
+   "dough",
+   "oven",
+   "sauce",
+   "vegetable"
+  ],
+  "rawStock": {
+   "dough": 6,
+   "tomato_sauce": 2,
+   "mozzarella": 4,
+   "tomato": 4,
+   "basil": 2
+  },
+  "preparedStock": {},
+  "orders": [
+   {
+    "customer": "maple",
+    "recipe": "margherita",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "tomato",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "basil",
+      "count": 3,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 20,
+    "arrivalMs": 1500
+   },
+   {
+    "customer": "hazel",
+    "recipe": "margherita",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "tomato",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "basil",
+      "count": 3,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 20,
+    "arrivalMs": 36416
+   },
+   {
+    "customer": "fern",
+    "recipe": "margherita",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "tomato",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "basil",
+      "count": 3,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 20,
+    "arrivalMs": 66788
+   }
+  ]
+ },
+ {
+  "id": "challenge_3",
+  "number": 3,
+  "name": "One Dough Each",
+  "focus": "Just enough dough to go around",
+  "unlockDay": 15,
+  "ovens": 1,
+  "maxWaiting": 3,
+  "patienceMs": 280000,
+  "limitedStock": true,
+  "targetCoins": 42,
+  "twoStarCoins": 61,
+  "threeStarCoins": 77,
+  "timeGoalMs": null,
+  "objective": {
+   "type": "noWaste",
+   "value": 0,
+   "text": "Throw no pizza away",
+   "reward": 50
+  },
+  "ingredients": [
+   "tomato",
+   "basil",
+   "mushroom",
+   "pepperoni",
+   "mozzarella",
+   "tomato_sauce",
+   "dough"
+  ],
+  "stations": [
+   "cheese",
+   "cutting",
+   "dough",
+   "meat",
+   "oven",
+   "sauce",
+   "vegetable"
+  ],
+  "rawStock": {
+   "dough": 5,
+   "tomato_sauce": 1,
+   "mozzarella": 2,
+   "pepperoni": 1,
+   "mushroom": 1,
+   "tomato": 1,
+   "basil": 1
+  },
+  "preparedStock": {},
+  "orders": [
+   {
+    "customer": "pip",
+    "recipe": "pepperoni",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "pepperoni",
+      "count": 6,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 19,
+    "arrivalMs": 1500
+   },
+   {
+    "customer": "maple",
+    "recipe": "mushroom",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "mushroom",
+      "count": 6,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 19,
+    "arrivalMs": 36126
+   },
+   {
+    "customer": "fern",
+    "recipe": "margherita",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "tomato",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "basil",
+      "count": 3,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 20,
+    "arrivalMs": 66958
+   },
+   {
+    "customer": "puddle",
+    "recipe": "pepperoni",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "pepperoni",
+      "count": 6,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 19,
+    "arrivalMs": 99896
+   }
+  ]
+ },
+ {
+  "id": "challenge_4",
+  "number": 4,
+  "name": "Busy Kitchen",
+  "focus": "Keep three jobs running together",
+  "unlockDay": 20,
+  "ovens": 1,
+  "maxWaiting": 3,
+  "patienceMs": 280000,
+  "limitedStock": false,
+  "targetCoins": 44,
+  "twoStarCoins": 64,
+  "threeStarCoins": 81,
+  "timeGoalMs": null,
+  "objective": {
+   "type": "parallel",
+   "value": 3,
+   "text": "Run 3 kitchen jobs at once",
+   "reward": 55
+  },
+  "ingredients": [
+   "tomato",
+   "basil",
+   "mushroom",
+   "onion",
+   "pepperoni",
+   "mozzarella",
+   "tomato_sauce",
+   "dough"
+  ],
+  "stations": [
+   "cheese",
+   "cutting",
+   "dough",
+   "meat",
+   "oven",
+   "sauce",
+   "vegetable"
+  ],
+  "rawStock": {
+   "dough": 7,
+   "tomato_sauce": 2,
+   "mozzarella": 4,
+   "mushroom": 2,
+   "onion": 2,
+   "tomato": 2,
+   "pepperoni": 2,
+   "basil": 2
+  },
+  "preparedStock": {},
+  "orders": [
+   {
+    "customer": "hazel",
+    "recipe": "cottage_garden",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "mushroom",
+      "count": 3,
+      "half": "whole"
+     },
+     {
+      "id": "onion",
+      "count": 3,
+      "half": "whole"
+     },
+     {
+      "id": "tomato",
+      "count": 3,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 21,
+    "arrivalMs": 1500
+   },
+   {
+    "customer": "fern",
+    "recipe": "pepperoni_mushroom",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "pepperoni",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "mushroom",
+      "count": 4,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 21,
+    "arrivalMs": 36551
+   },
+   {
+    "customer": "pip",
+    "recipe": "onion_lover",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "onion",
+      "count": 5,
+      "half": "whole"
+     },
+     {
+      "id": "basil",
+      "count": 2,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 20,
+    "arrivalMs": 74444
+   },
+   {
+    "customer": "puddle",
+    "recipe": "pepperoni",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "pepperoni",
+      "count": 6,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 19,
+    "arrivalMs": 110367
+   }
+  ]
+ },
+ {
+  "id": "challenge_5",
+  "number": 5,
+  "name": "Big Family",
+  "focus": "Large pizzas only",
+  "unlockDay": 28,
+  "ovens": 1,
+  "maxWaiting": 3,
+  "patienceMs": 330000,
+  "limitedStock": false,
+  "targetCoins": 56,
+  "twoStarCoins": 82,
+  "threeStarCoins": 104,
+  "timeGoalMs": null,
+  "objective": {
+   "type": "happyAll",
+   "value": 0,
+   "text": "Keep every guest until served",
+   "reward": 60
+  },
+  "ingredients": [
+   "mushroom",
+   "onion",
+   "capsicum",
+   "olive",
+   "corn",
+   "pepperoni",
+   "mozzarella",
+   "tomato_sauce",
+   "dough"
+  ],
+  "stations": [
+   "cheese",
+   "cutting",
+   "dough",
+   "meat",
+   "oven",
+   "sauce",
+   "vegetable"
+  ],
+  "rawStock": {
+   "dough": 7,
+   "tomato_sauce": 2,
+   "mozzarella": 4,
+   "capsicum": 4,
+   "olive": 2,
+   "onion": 2,
+   "mushroom": 2,
+   "pepperoni": 2,
+   "corn": 2
+  },
+  "preparedStock": {},
+  "orders": [
+   {
+    "customer": "fern",
+    "recipe": "veggie_delight",
+    "size": "large",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 5,
+    "toppings": [
+     {
+      "id": "capsicum",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "olive",
+      "count": 5,
+      "half": "whole"
+     },
+     {
+      "id": "onion",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "mushroom",
+      "count": 4,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 8,
+    "note": "",
+    "value": 30,
+    "arrivalMs": 1500
+   },
+   {
+    "customer": "hazel",
+    "recipe": "pepperoni",
+    "size": "large",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 5,
+    "toppings": [
+     {
+      "id": "pepperoni",
+      "count": 8,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 8,
+    "note": "",
+    "value": 24,
+    "arrivalMs": 31789
+   },
+   {
+    "customer": "maple",
+    "recipe": "sweetcorn_sunny",
+    "size": "large",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 5,
+    "toppings": [
+     {
+      "id": "corn",
+      "count": 5,
+      "half": "whole"
+     },
+     {
+      "id": "capsicum",
+      "count": 4,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 8,
+    "note": "",
+    "value": 24,
+    "arrivalMs": 62111
+   },
+   {
+    "customer": "pip",
+    "recipe": "capsicum_crunch",
+    "size": "large",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 5,
+    "toppings": [
+     {
+      "id": "capsicum",
+      "count": 6,
+      "half": "whole"
+     },
+     {
+      "id": "onion",
+      "count": 4,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 8,
+    "note": "",
+    "value": 25,
+    "arrivalMs": 100494
+   }
+  ]
+ },
+ {
+  "id": "challenge_6",
+  "number": 6,
+  "name": "Island Holiday",
+  "focus": "Everybody wants pineapple",
+  "unlockDay": 33,
+  "ovens": 1,
+  "maxWaiting": 3,
+  "patienceMs": 280000,
+  "limitedStock": false,
+  "targetCoins": 54,
+  "twoStarCoins": 79,
+  "threeStarCoins": 100,
+  "timeGoalMs": null,
+  "objective": {
+   "type": "perfect",
+   "value": 3,
+   "text": "Serve 3 perfect pizzas",
+   "reward": 65
+  },
+  "ingredients": [
+   "pineapple",
+   "ham",
+   "mozzarella",
+   "tomato_sauce",
+   "dough"
+  ],
+  "stations": [
+   "cheese",
+   "cutting",
+   "dough",
+   "meat",
+   "oven",
+   "sauce",
+   "vegetable"
+  ],
+  "rawStock": {
+   "dough": 9,
+   "tomato_sauce": 4,
+   "mozzarella": 4,
+   "ham": 4,
+   "pineapple": 4
+  },
+  "preparedStock": {},
+  "orders": [
+   {
+    "customer": "pip",
+    "recipe": "hawaiian",
+    "size": "small",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 3,
+    "toppings": [
+     {
+      "id": "ham",
+      "count": 3,
+      "half": "whole"
+     },
+     {
+      "id": "pineapple",
+      "count": 3,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 4,
+    "note": "",
+    "value": 16,
+    "arrivalMs": 1500
+   },
+   {
+    "customer": "fern",
+    "recipe": "hawaiian",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "ham",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "pineapple",
+      "count": 4,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 21,
+    "arrivalMs": 33283
+   },
+   {
+    "customer": "rusty",
+    "recipe": "hawaiian",
+    "size": "large",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 5,
+    "toppings": [
+     {
+      "id": "ham",
+      "count": 5,
+      "half": "whole"
+     },
+     {
+      "id": "pineapple",
+      "count": 5,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 8,
+    "note": "",
+    "value": 25,
+    "arrivalMs": 65617
+   },
+   {
+    "customer": "truffle",
+    "recipe": "hawaiian",
+    "size": "small",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 3,
+    "toppings": [
+     {
+      "id": "ham",
+      "count": 3,
+      "half": "whole"
+     },
+     {
+      "id": "pineapple",
+      "count": 3,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 4,
+    "note": "",
+    "value": 16,
+    "arrivalMs": 97993
+   },
+   {
+    "customer": "maple",
+    "recipe": "hawaiian",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "ham",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "pineapple",
+      "count": 4,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 21,
+    "arrivalMs": 132294
+   }
+  ]
+ },
+ {
+  "id": "challenge_7",
+  "number": 7,
+  "name": "Sauce Switch",
+  "focus": "A different sauce each time",
+  "unlockDay": 48,
+  "ovens": 1,
+  "maxWaiting": 3,
+  "patienceMs": 280000,
+  "limitedStock": false,
+  "targetCoins": 59,
+  "twoStarCoins": 87,
+  "threeStarCoins": 110,
+  "timeGoalMs": null,
+  "objective": {
+   "type": "noBurn",
+   "value": 0,
+   "text": "Burn nothing",
+   "reward": 70
+  },
+  "ingredients": [
+   "tomato",
+   "basil",
+   "mushroom",
+   "onion",
+   "olive",
+   "spinach",
+   "chicken",
+   "mozzarella",
+   "tomato_sauce",
+   "pesto",
+   "white_sauce",
+   "bbq",
+   "dough"
+  ],
+  "stations": [
+   "cheese",
+   "cutting",
+   "dough",
+   "meat",
+   "oven",
+   "sauce",
+   "vegetable"
+  ],
+  "rawStock": {
+   "dough": 9,
+   "pesto": 2,
+   "mozzarella": 4,
+   "tomato": 2,
+   "olive": 2,
+   "white_sauce": 2,
+   "mushroom": 2,
+   "spinach": 2,
+   "bbq": 2,
+   "chicken": 2,
+   "onion": 2,
+   "tomato_sauce": 2,
+   "basil": 2
+  },
+  "preparedStock": {},
+  "orders": [
+   {
+    "customer": "lotus",
+    "recipe": "pesto_garden",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "pesto",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "tomato",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "olive",
+      "count": 3,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 22,
+    "arrivalMs": 1500
+   },
+   {
+    "customer": "maple",
+    "recipe": "white_mushroom",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "white_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "mushroom",
+      "count": 5,
+      "half": "whole"
+     },
+     {
+      "id": "spinach",
+      "count": 3,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 23,
+    "arrivalMs": 32399
+   },
+   {
+    "customer": "quill",
+    "recipe": "bbq_chicken",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "bbq",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "chicken",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "onion",
+      "count": 3,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 22,
+    "arrivalMs": 61975
+   },
+   {
+    "customer": "pip",
+    "recipe": "margherita",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "tomato",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "basil",
+      "count": 3,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 20,
+    "arrivalMs": 99692
+   },
+   {
+    "customer": "truffle",
+    "recipe": "green_meadow",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "pesto",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "spinach",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "mushroom",
+      "count": 3,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 22,
+    "arrivalMs": 138666
+   }
+  ]
+ },
+ {
+  "id": "challenge_8",
+  "number": 8,
+  "name": "Crispy Club",
+  "focus": "Well done, every one",
+  "unlockDay": 50,
+  "ovens": 2,
+  "maxWaiting": 3,
+  "patienceMs": 280000,
+  "limitedStock": false,
+  "targetCoins": 45,
+  "twoStarCoins": 66,
+  "threeStarCoins": 84,
+  "timeGoalMs": null,
+  "objective": {
+   "type": "perfect",
+   "value": 3,
+   "text": "Serve 3 perfect pizzas",
+   "reward": 75
+  },
+  "ingredients": [
+   "mushroom",
+   "onion",
+   "pepperoni",
+   "ham",
+   "chicken",
+   "mozzarella",
+   "cheddar",
+   "tomato_sauce",
+   "bbq",
+   "dough"
+  ],
+  "stations": [
+   "cheese",
+   "cutting",
+   "dough",
+   "meat",
+   "oven",
+   "sauce",
+   "vegetable"
+  ],
+  "rawStock": {
+   "dough": 7,
+   "tomato_sauce": 2,
+   "mozzarella": 4,
+   "pepperoni": 2,
+   "bbq": 2,
+   "chicken": 2,
+   "onion": 2,
+   "ham": 2,
+   "mushroom": 2,
+   "cheddar": 2
+  },
+  "preparedStock": {},
+  "orders": [
+   {
+    "customer": "truffle",
+    "recipe": "pepperoni",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "pepperoni",
+      "count": 6,
+      "half": "whole"
+     }
+    ],
+    "bake": "wellDone",
+    "sliceCount": 6,
+    "note": "Well done, please!",
+    "value": 20,
+    "arrivalMs": 1500
+   },
+   {
+    "customer": "quill",
+    "recipe": "bbq_chicken",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "bbq",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "chicken",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "onion",
+      "count": 3,
+      "half": "whole"
+     }
+    ],
+    "bake": "wellDone",
+    "sliceCount": 6,
+    "note": "Well done, please!",
+    "value": 23,
+    "arrivalMs": 39660
+   },
+   {
+    "customer": "pip",
+    "recipe": "ham_mushroom",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "ham",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "mushroom",
+      "count": 4,
+      "half": "whole"
+     }
+    ],
+    "bake": "wellDone",
+    "sliceCount": 6,
+    "note": "Well done, please!",
+    "value": 22,
+    "arrivalMs": 77934
+   },
+   {
+    "customer": "maple",
+    "recipe": "cheesy_duo",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "cheddar",
+      "count": 3,
+      "half": "whole"
+     }
+    ],
+    "bake": "wellDone",
+    "sliceCount": 6,
+    "note": "Well done, please!",
+    "value": 18,
+    "arrivalMs": 108353
+   }
+  ]
+ },
+ {
+  "id": "challenge_9",
+  "number": 9,
+  "name": "Half and Half Hour",
+  "focus": "Two flavours on every pizza",
+  "unlockDay": 54,
+  "ovens": 2,
+  "maxWaiting": 3,
+  "patienceMs": 330000,
+  "limitedStock": false,
+  "targetCoins": 54,
+  "twoStarCoins": 79,
+  "threeStarCoins": 100,
+  "timeGoalMs": null,
+  "objective": {
+   "type": "perfect",
+   "value": 2,
+   "text": "Serve 2 perfect pizzas",
+   "reward": 80
+  },
+  "ingredients": [
+   "tomato",
+   "basil",
+   "mushroom",
+   "onion",
+   "capsicum",
+   "pineapple",
+   "pepperoni",
+   "ham",
+   "mozzarella",
+   "tomato_sauce",
+   "dough"
+  ],
+  "stations": [
+   "cheese",
+   "cutting",
+   "dough",
+   "meat",
+   "oven",
+   "sauce",
+   "vegetable"
+  ],
+  "rawStock": {
+   "dough": 7,
+   "tomato_sauce": 2,
+   "mozzarella": 4,
+   "pepperoni": 2,
+   "mushroom": 2,
+   "capsicum": 2,
+   "onion": 2,
+   "tomato": 2,
+   "basil": 2,
+   "ham": 2,
+   "pineapple": 2
+  },
+  "preparedStock": {},
+  "orders": [
+   {
+    "customer": "lotus",
+    "recipe": "pepperoni",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "pepperoni",
+      "count": 4,
+      "half": "left"
+     },
+     {
+      "id": "mushroom",
+      "count": 4,
+      "half": "right"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "Half Pepperoni, half Mushroom!",
+    "value": 24,
+    "arrivalMs": 1500
+   },
+   {
+    "customer": "maple",
+    "recipe": "capsicum_crunch",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "capsicum",
+      "count": 3,
+      "half": "left"
+     },
+     {
+      "id": "onion",
+      "count": 2,
+      "half": "left"
+     },
+     {
+      "id": "tomato",
+      "count": 3,
+      "half": "right"
+     },
+     {
+      "id": "basil",
+      "count": 2,
+      "half": "right"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "Half Capsicum Crunch, half Margherita!",
+    "value": 25,
+    "arrivalMs": 40511
+   },
+   {
+    "customer": "puddle",
+    "recipe": "hawaiian",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "ham",
+      "count": 3,
+      "half": "left"
+     },
+     {
+      "id": "pineapple",
+      "count": 3,
+      "half": "left"
+     },
+     {
+      "id": "onion",
+      "count": 3,
+      "half": "right"
+     },
+     {
+      "id": "basil",
+      "count": 2,
+      "half": "right"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "Half Hawaiian, half Onion Lover!",
+    "value": 26,
+    "arrivalMs": 76281
+   },
+   {
+    "customer": "hazel",
+    "recipe": "mushroom",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "mushroom",
+      "count": 4,
+      "half": "left"
+     },
+     {
+      "id": "pepperoni",
+      "count": 4,
+      "half": "right"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "Half Mushroom, half Pepperoni!",
+    "value": 24,
+    "arrivalMs": 109333
+   }
+  ]
+ },
+ {
+  "id": "challenge_10",
+  "number": 10,
+  "name": "Cheese Council",
+  "focus": "Four cheeses, five judges",
+  "unlockDay": 68,
+  "ovens": 2,
+  "maxWaiting": 3,
+  "patienceMs": 280000,
+  "limitedStock": false,
+  "targetCoins": 54,
+  "twoStarCoins": 79,
+  "threeStarCoins": 100,
+  "timeGoalMs": null,
+  "objective": {
+   "type": "happyAll",
+   "value": 0,
+   "text": "Keep every guest until served",
+   "reward": 90
+  },
+  "ingredients": [
+   "mozzarella",
+   "cheddar",
+   "parmesan",
+   "blue_cheese",
+   "white_sauce",
+   "dough"
+  ],
+  "stations": [
+   "cheese",
+   "cutting",
+   "dough",
+   "oven",
+   "sauce"
+  ],
+  "rawStock": {
+   "dough": 9,
+   "white_sauce": 4,
+   "mozzarella": 4,
+   "cheddar": 2,
+   "parmesan": 2,
+   "blue_cheese": 2
+  },
+  "preparedStock": {},
+  "orders": [
+   {
+    "customer": "pip",
+    "recipe": "four_cheese",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "white_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "cheddar",
+      "count": 2,
+      "half": "whole"
+     },
+     {
+      "id": "parmesan",
+      "count": 2,
+      "half": "whole"
+     },
+     {
+      "id": "blue_cheese",
+      "count": 2,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 21,
+    "arrivalMs": 1500
+   },
+   {
+    "customer": "lotus",
+    "recipe": "four_cheese",
+    "size": "small",
+    "crust": "regular",
+    "sauce": "white_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 3,
+    "toppings": [
+     {
+      "id": "cheddar",
+      "count": 2,
+      "half": "whole"
+     },
+     {
+      "id": "parmesan",
+      "count": 2,
+      "half": "whole"
+     },
+     {
+      "id": "blue_cheese",
+      "count": 2,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 4,
+    "note": "",
+    "value": 18,
+    "arrivalMs": 31729
+   },
+   {
+    "customer": "hazel",
+    "recipe": "four_cheese",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "white_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "cheddar",
+      "count": 2,
+      "half": "whole"
+     },
+     {
+      "id": "parmesan",
+      "count": 2,
+      "half": "whole"
+     },
+     {
+      "id": "blue_cheese",
+      "count": 2,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 21,
+    "arrivalMs": 62539
+   },
+   {
+    "customer": "rusty",
+    "recipe": "four_cheese",
+    "size": "small",
+    "crust": "regular",
+    "sauce": "white_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 3,
+    "toppings": [
+     {
+      "id": "cheddar",
+      "count": 2,
+      "half": "whole"
+     },
+     {
+      "id": "parmesan",
+      "count": 2,
+      "half": "whole"
+     },
+     {
+      "id": "blue_cheese",
+      "count": 2,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 4,
+    "note": "",
+    "value": 18,
+    "arrivalMs": 93449
+   },
+   {
+    "customer": "puddle",
+    "recipe": "four_cheese",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "white_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "cheddar",
+      "count": 2,
+      "half": "whole"
+     },
+     {
+      "id": "parmesan",
+      "count": 2,
+      "half": "whole"
+     },
+     {
+      "id": "blue_cheese",
+      "count": 2,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 21,
+    "arrivalMs": 129173
+   }
+  ]
+ },
+ {
+  "id": "challenge_11",
+  "number": 11,
+  "name": "Empty Pantry",
+  "focus": "Exact stock, big appetites",
+  "unlockDay": 75,
+  "ovens": 2,
+  "maxWaiting": 3,
+  "patienceMs": 330000,
+  "limitedStock": true,
+  "targetCoins": 62,
+  "twoStarCoins": 91,
+  "threeStarCoins": 116,
+  "timeGoalMs": null,
+  "objective": {
+   "type": "noWaste",
+   "value": 0,
+   "text": "Throw no pizza away",
+   "reward": 100
+  },
+  "ingredients": [
+   "basil",
+   "mushroom",
+   "onion",
+   "capsicum",
+   "olive",
+   "corn",
+   "jalapeno",
+   "pepperoni",
+   "bacon",
+   "sausage",
+   "shrimp",
+   "mozzarella",
+   "tomato_sauce",
+   "white_sauce",
+   "dough"
+  ],
+  "stations": [
+   "cheese",
+   "cutting",
+   "dough",
+   "meat",
+   "oven",
+   "sauce",
+   "vegetable"
+  ],
+  "rawStock": {
+   "dough": 6,
+   "tomato_sauce": 1,
+   "mozzarella": 2,
+   "pepperoni": 1,
+   "sausage": 1,
+   "mushroom": 1,
+   "onion": 1,
+   "capsicum": 1,
+   "olive": 1,
+   "white_sauce": 1,
+   "shrimp": 1,
+   "basil": 1,
+   "bacon": 1,
+   "corn": 1,
+   "jalapeno": 1
+  },
+  "preparedStock": {},
+  "orders": [
+   {
+    "customer": "hazel",
+    "recipe": "supreme",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "pepperoni",
+      "count": 3,
+      "half": "whole"
+     },
+     {
+      "id": "sausage",
+      "count": 3,
+      "half": "whole"
+     },
+     {
+      "id": "mushroom",
+      "count": 3,
+      "half": "whole"
+     },
+     {
+      "id": "onion",
+      "count": 2,
+      "half": "whole"
+     },
+     {
+      "id": "capsicum",
+      "count": 2,
+      "half": "whole"
+     },
+     {
+      "id": "olive",
+      "count": 3,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 26,
+    "arrivalMs": 1500
+   },
+   {
+    "customer": "pip",
+    "recipe": "seaside",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "white_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "shrimp",
+      "count": 5,
+      "half": "whole"
+     },
+     {
+      "id": "basil",
+      "count": 3,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 23,
+    "arrivalMs": 37368
+   },
+   {
+    "customer": "puddle",
+    "recipe": "sausage_feast",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "sausage",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "pepperoni",
+      "count": 3,
+      "half": "whole"
+     },
+     {
+      "id": "onion",
+      "count": 2,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 21,
+    "arrivalMs": 75424
+   },
+   {
+    "customer": "truffle",
+    "recipe": "bacon_corn",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "white_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "bacon",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "corn",
+      "count": 3,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 22,
+    "arrivalMs": 109947
+   },
+   {
+    "customer": "maple",
+    "recipe": "spicy_veg",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "jalapeno",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "capsicum",
+      "count": 3,
+      "half": "whole"
+     },
+     {
+      "id": "onion",
+      "count": 3,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 22,
+    "arrivalMs": 148120
+   }
+  ]
+ },
+ {
+  "id": "challenge_12",
+  "number": 12,
+  "name": "Bruno's Final Test",
+  "focus": "Everything you have learned",
+  "unlockDay": 90,
+  "ovens": 3,
+  "maxWaiting": 4,
+  "patienceMs": 280000,
+  "limitedStock": false,
+  "targetCoins": 103,
+  "twoStarCoins": 150,
+  "threeStarCoins": 192,
+  "timeGoalMs": null,
+  "objective": {
+   "type": "perfect",
+   "value": 5,
+   "text": "Serve 5 perfect pizzas",
+   "reward": 200
+  },
+  "ingredients": [
+   "tomato",
+   "basil",
+   "mushroom",
+   "onion",
+   "capsicum",
+   "olive",
+   "corn",
+   "pepperoni",
+   "chicken",
+   "bacon",
+   "sausage",
+   "shrimp",
+   "mozzarella",
+   "cheddar",
+   "parmesan",
+   "blue_cheese",
+   "tomato_sauce",
+   "pesto",
+   "white_sauce",
+   "bbq",
+   "dough"
+  ],
+  "stations": [
+   "cheese",
+   "cutting",
+   "dough",
+   "meat",
+   "oven",
+   "sauce",
+   "vegetable"
+  ],
+  "rawStock": {
+   "dough": 13,
+   "tomato_sauce": 2,
+   "mozzarella": 7,
+   "pepperoni": 2,
+   "sausage": 2,
+   "mushroom": 2,
+   "onion": 2,
+   "capsicum": 2,
+   "olive": 2,
+   "white_sauce": 2,
+   "cheddar": 2,
+   "parmesan": 2,
+   "blue_cheese": 2,
+   "bbq": 2,
+   "chicken": 2,
+   "shrimp": 2,
+   "basil": 2,
+   "bacon": 2,
+   "corn": 2,
+   "pesto": 2,
+   "tomato": 2
+  },
+  "preparedStock": {},
+  "orders": [
+   {
+    "customer": "rusty",
+    "recipe": "supreme",
+    "size": "large",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 5,
+    "toppings": [
+     {
+      "id": "pepperoni",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "sausage",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "mushroom",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "onion",
+      "count": 3,
+      "half": "whole"
+     },
+     {
+      "id": "capsicum",
+      "count": 3,
+      "half": "whole"
+     },
+     {
+      "id": "olive",
+      "count": 4,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 8,
+    "note": "",
+    "value": 33,
+    "arrivalMs": 1500
+   },
+   {
+    "customer": "truffle",
+    "recipe": "four_cheese",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "white_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "cheddar",
+      "count": 2,
+      "half": "whole"
+     },
+     {
+      "id": "parmesan",
+      "count": 2,
+      "half": "whole"
+     },
+     {
+      "id": "blue_cheese",
+      "count": 2,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 21,
+    "arrivalMs": 34183
+   },
+   {
+    "customer": "hazel",
+    "recipe": "bbq_chicken",
+    "size": "small",
+    "crust": "regular",
+    "sauce": "bbq",
+    "cheese": "mozzarella",
+    "cheeseCount": 3,
+    "toppings": [
+     {
+      "id": "chicken",
+      "count": 3,
+      "half": "whole"
+     },
+     {
+      "id": "onion",
+      "count": 2,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 4,
+    "note": "",
+    "value": 18,
+    "arrivalMs": 65309
+   },
+   {
+    "customer": "puddle",
+    "recipe": "seaside",
+    "size": "large",
+    "crust": "regular",
+    "sauce": "white_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 5,
+    "toppings": [
+     {
+      "id": "shrimp",
+      "count": 6,
+      "half": "whole"
+     },
+     {
+      "id": "basil",
+      "count": 4,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 8,
+    "note": "",
+    "value": 27,
+    "arrivalMs": 98865
+   },
+   {
+    "customer": "fern",
+    "recipe": "veggie_delight",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "capsicum",
+      "count": 3,
+      "half": "whole"
+     },
+     {
+      "id": "olive",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "onion",
+      "count": 3,
+      "half": "whole"
+     },
+     {
+      "id": "mushroom",
+      "count": 3,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 24,
+    "arrivalMs": 129036
+   },
+   {
+    "customer": "quill",
+    "recipe": "sausage_feast",
+    "size": "small",
+    "crust": "regular",
+    "sauce": "tomato_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 3,
+    "toppings": [
+     {
+      "id": "sausage",
+      "count": 3,
+      "half": "whole"
+     },
+     {
+      "id": "pepperoni",
+      "count": 2,
+      "half": "whole"
+     },
+     {
+      "id": "onion",
+      "count": 2,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 4,
+    "note": "",
+    "value": 17,
+    "arrivalMs": 159438
+   },
+   {
+    "customer": "monty",
+    "recipe": "bacon_corn",
+    "size": "large",
+    "crust": "regular",
+    "sauce": "white_sauce",
+    "cheese": "mozzarella",
+    "cheeseCount": 5,
+    "toppings": [
+     {
+      "id": "bacon",
+      "count": 5,
+      "half": "whole"
+     },
+     {
+      "id": "corn",
+      "count": 4,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 8,
+    "note": "",
+    "value": 26,
+    "arrivalMs": 190240
+   },
+   {
+    "customer": "pip",
+    "recipe": "pesto_garden",
+    "size": "medium",
+    "crust": "regular",
+    "sauce": "pesto",
+    "cheese": "mozzarella",
+    "cheeseCount": 4,
+    "toppings": [
+     {
+      "id": "tomato",
+      "count": 4,
+      "half": "whole"
+     },
+     {
+      "id": "olive",
+      "count": 3,
+      "half": "whole"
+     }
+    ],
+    "bake": "perfect",
+    "sliceCount": 6,
+    "note": "",
+    "value": 22,
+    "arrivalMs": 218589
+   }
+  ]
+ }
+]

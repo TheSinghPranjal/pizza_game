@@ -1,0 +1,547 @@
+[
+ {
+  "id": "tomato",
+  "name": "Tomato",
+  "category": "vegetable",
+  "unlockLevel": 4,
+  "restockCost": 3,
+  "prep": {
+   "station": "vegetable",
+   "rawCost": 1,
+   "outputQuantity": 10,
+   "cutPattern": "slice",
+   "steps": [
+    {
+     "type": "chop",
+     "work": 5
+    }
+   ]
+  }
+ },
+ {
+  "id": "basil",
+  "name": "Basil",
+  "category": "vegetable",
+  "unlockLevel": 4,
+  "restockCost": 3,
+  "prep": {
+   "station": "vegetable",
+   "rawCost": 1,
+   "outputQuantity": 12,
+   "cutPattern": "pluck",
+   "steps": [
+    {
+     "type": "chop",
+     "work": 4
+    }
+   ]
+  }
+ },
+ {
+  "id": "mushroom",
+  "name": "Mushroom",
+  "category": "vegetable",
+  "unlockLevel": 13,
+  "restockCost": 3,
+  "prep": {
+   "station": "vegetable",
+   "rawCost": 1,
+   "outputQuantity": 10,
+   "cutPattern": "slice",
+   "steps": [
+    {
+     "type": "chop",
+     "work": 5
+    }
+   ]
+  }
+ },
+ {
+  "id": "onion",
+  "name": "Onion",
+  "category": "vegetable",
+  "unlockLevel": 16,
+  "restockCost": 3,
+  "prep": {
+   "station": "vegetable",
+   "rawCost": 1,
+   "outputQuantity": 10,
+   "cutPattern": "ring",
+   "steps": [
+    {
+     "type": "chop",
+     "work": 6
+    }
+   ]
+  }
+ },
+ {
+  "id": "capsicum",
+  "name": "Capsicum",
+  "category": "vegetable",
+  "unlockLevel": 21,
+  "restockCost": 3,
+  "prep": {
+   "station": "vegetable",
+   "rawCost": 1,
+   "outputQuantity": 10,
+   "cutPattern": "slice",
+   "steps": [
+    {
+     "type": "chop",
+     "work": 6
+    }
+   ]
+  }
+ },
+ {
+  "id": "olive",
+  "name": "Olives",
+  "category": "vegetable",
+  "unlockLevel": 23,
+  "restockCost": 4,
+  "prep": {
+   "station": "vegetable",
+   "rawCost": 1,
+   "outputQuantity": 12,
+   "cutPattern": "ring",
+   "steps": [
+    {
+     "type": "chop",
+     "work": 5
+    }
+   ]
+  }
+ },
+ {
+  "id": "corn",
+  "name": "Corn",
+  "category": "vegetable",
+  "unlockLevel": 26,
+  "restockCost": 3,
+  "prep": {
+   "station": "vegetable",
+   "rawCost": 1,
+   "outputQuantity": 12,
+   "cutPattern": "strip",
+   "steps": [
+    {
+     "type": "chop",
+     "work": 4
+    }
+   ]
+  }
+ },
+ {
+  "id": "pineapple",
+  "name": "Pineapple",
+  "category": "vegetable",
+  "unlockLevel": 32,
+  "restockCost": 4,
+  "prep": {
+   "station": "vegetable",
+   "rawCost": 1,
+   "outputQuantity": 12,
+   "cutPattern": "dice",
+   "steps": [
+    {
+     "type": "chop",
+     "work": 7
+    }
+   ]
+  }
+ },
+ {
+  "id": "spinach",
+  "name": "Spinach",
+  "category": "vegetable",
+  "unlockLevel": 38,
+  "restockCost": 3,
+  "prep": {
+   "station": "vegetable",
+   "rawCost": 1,
+   "outputQuantity": 12,
+   "cutPattern": "pluck",
+   "steps": [
+    {
+     "type": "chop",
+     "work": 4
+    }
+   ]
+  }
+ },
+ {
+  "id": "jalapeno",
+  "name": "Jalapeño",
+  "category": "vegetable",
+  "unlockLevel": 52,
+  "restockCost": 4,
+  "prep": {
+   "station": "vegetable",
+   "rawCost": 1,
+   "outputQuantity": 10,
+   "cutPattern": "ring",
+   "steps": [
+    {
+     "type": "chop",
+     "work": 6
+    }
+   ]
+  }
+ },
+ {
+  "id": "pepperoni",
+  "name": "Pepperoni",
+  "category": "meat",
+  "unlockLevel": 11,
+  "restockCost": 4,
+  "prep": {
+   "station": "meat",
+   "rawCost": 1,
+   "outputQuantity": 12,
+   "cutPattern": "slice",
+   "steps": [
+    {
+     "type": "chop",
+     "work": 6
+    }
+   ]
+  }
+ },
+ {
+  "id": "ham",
+  "name": "Ham",
+  "category": "meat",
+  "unlockLevel": 29,
+  "restockCost": 4,
+  "prep": {
+   "station": "meat",
+   "rawCost": 1,
+   "outputQuantity": 10,
+   "cutPattern": "dice",
+   "steps": [
+    {
+     "type": "chop",
+     "work": 6
+    }
+   ]
+  }
+ },
+ {
+  "id": "chicken",
+  "name": "Chicken",
+  "category": "meat",
+  "unlockLevel": 47,
+  "restockCost": 5,
+  "prep": {
+   "station": "meat",
+   "rawCost": 1,
+   "outputQuantity": 10,
+   "cutPattern": "dice",
+   "steps": [
+    {
+     "type": "cook",
+     "durationMs": 7000
+    },
+    {
+     "type": "chop",
+     "work": 5
+    }
+   ]
+  }
+ },
+ {
+  "id": "bacon",
+  "name": "Bacon",
+  "category": "meat",
+  "unlockLevel": 55,
+  "restockCost": 5,
+  "prep": {
+   "station": "meat",
+   "rawCost": 1,
+   "outputQuantity": 10,
+   "cutPattern": "strip",
+   "steps": [
+    {
+     "type": "cook",
+     "durationMs": 6000
+    },
+    {
+     "type": "chop",
+     "work": 4
+    }
+   ]
+  }
+ },
+ {
+  "id": "sausage",
+  "name": "Sausage",
+  "category": "meat",
+  "unlockLevel": 61,
+  "restockCost": 5,
+  "prep": {
+   "station": "meat",
+   "rawCost": 1,
+   "outputQuantity": 10,
+   "cutPattern": "dice",
+   "steps": [
+    {
+     "type": "cook",
+     "durationMs": 6000
+    },
+    {
+     "type": "chop",
+     "work": 5
+    }
+   ]
+  }
+ },
+ {
+  "id": "shrimp",
+  "name": "Shrimp",
+  "category": "seafood",
+  "unlockLevel": 71,
+  "restockCost": 6,
+  "prep": {
+   "station": "meat",
+   "rawCost": 1,
+   "outputQuantity": 8,
+   "cutPattern": "none",
+   "steps": [
+    {
+     "type": "drain",
+     "durationMs": 4000
+    },
+    {
+     "type": "cook",
+     "durationMs": 5000
+    }
+   ]
+  }
+ },
+ {
+  "id": "mozzarella",
+  "name": "Mozzarella",
+  "category": "cheese",
+  "unlockLevel": 1,
+  "restockCost": 4,
+  "prep": {
+   "station": "cheese",
+   "rawCost": 1,
+   "outputQuantity": 10,
+   "cutPattern": "shred",
+   "steps": [
+    {
+     "type": "grate",
+     "work": 6
+    }
+   ]
+  }
+ },
+ {
+  "id": "cheddar",
+  "name": "Cheddar",
+  "category": "cheese",
+  "unlockLevel": 44,
+  "restockCost": 5,
+  "prep": {
+   "station": "cheese",
+   "rawCost": 1,
+   "outputQuantity": 10,
+   "cutPattern": "shred",
+   "steps": [
+    {
+     "type": "grate",
+     "work": 6
+    }
+   ]
+  }
+ },
+ {
+  "id": "parmesan",
+  "name": "Parmesan",
+  "category": "cheese",
+  "unlockLevel": 58,
+  "restockCost": 5,
+  "prep": {
+   "station": "cheese",
+   "rawCost": 1,
+   "outputQuantity": 10,
+   "cutPattern": "shred",
+   "steps": [
+    {
+     "type": "grate",
+     "work": 6
+    }
+   ]
+  }
+ },
+ {
+  "id": "blue_cheese",
+  "name": "Blue Cheese",
+  "category": "cheese",
+  "unlockLevel": 67,
+  "restockCost": 6,
+  "prep": {
+   "station": "cheese",
+   "rawCost": 1,
+   "outputQuantity": 10,
+   "cutPattern": "shred",
+   "steps": [
+    {
+     "type": "grate",
+     "work": 6
+    }
+   ]
+  }
+ },
+ {
+  "id": "tomato_sauce",
+  "name": "Tomato Sauce",
+  "category": "sauce",
+  "unlockLevel": 1,
+  "restockCost": 5,
+  "prep": {
+   "station": "sauce",
+   "rawCost": 1,
+   "outputQuantity": 4,
+   "cutPattern": "none",
+   "steps": [
+    {
+     "type": "add",
+     "work": 3,
+     "items": [
+      "tomato",
+      "garlic",
+      "basil"
+     ]
+    },
+    {
+     "type": "stir",
+     "work": 4
+    },
+    {
+     "type": "simmer",
+     "durationMs": 7000
+    }
+   ]
+  }
+ },
+ {
+  "id": "pesto",
+  "name": "Pesto",
+  "category": "sauce",
+  "unlockLevel": 36,
+  "restockCost": 6,
+  "prep": {
+   "station": "sauce",
+   "rawCost": 1,
+   "outputQuantity": 4,
+   "cutPattern": "none",
+   "steps": [
+    {
+     "type": "add",
+     "work": 3,
+     "items": [
+      "basil",
+      "garlic",
+      "oil"
+     ]
+    },
+    {
+     "type": "stir",
+     "work": 6
+    }
+   ]
+  }
+ },
+ {
+  "id": "white_sauce",
+  "name": "White Sauce",
+  "category": "sauce",
+  "unlockLevel": 41,
+  "restockCost": 6,
+  "prep": {
+   "station": "sauce",
+   "rawCost": 1,
+   "outputQuantity": 4,
+   "cutPattern": "none",
+   "steps": [
+    {
+     "type": "add",
+     "work": 3,
+     "items": [
+      "butter",
+      "milk",
+      "garlic"
+     ]
+    },
+    {
+     "type": "stir",
+     "work": 5
+    },
+    {
+     "type": "simmer",
+     "durationMs": 6000
+    }
+   ]
+  }
+ },
+ {
+  "id": "bbq",
+  "name": "BBQ Sauce",
+  "category": "sauce",
+  "unlockLevel": 48,
+  "restockCost": 6,
+  "prep": {
+   "station": "sauce",
+   "rawCost": 1,
+   "outputQuantity": 4,
+   "cutPattern": "none",
+   "steps": [
+    {
+     "type": "add",
+     "work": 2,
+     "items": [
+      "tomato",
+      "honey"
+     ]
+    },
+    {
+     "type": "stir",
+     "work": 4
+    },
+    {
+     "type": "add",
+     "work": 1,
+     "items": [
+      "spice"
+     ]
+    },
+    {
+     "type": "simmer",
+     "durationMs": 8000
+    }
+   ]
+  }
+ },
+ {
+  "id": "dough",
+  "name": "Dough",
+  "category": "dough",
+  "unlockLevel": 1,
+  "restockCost": 3,
+  "prep": {
+   "station": "dough",
+   "rawCost": 1,
+   "outputQuantity": 1,
+   "cutPattern": "none",
+   "steps": [
+    {
+     "type": "roll",
+     "work": 1
+    }
+   ]
+  }
+ }
+]

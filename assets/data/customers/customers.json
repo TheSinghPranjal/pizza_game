@@ -1,0 +1,141 @@
+{
+ "personalities": {
+  "patient": {
+   "patienceFactor": 1.5,
+   "tipFactor": 1.0,
+   "strictness": 0.8
+  },
+  "hungry": {
+   "patienceFactor": 0.85,
+   "tipFactor": 1.1,
+   "strictness": 0.9
+  },
+  "friendly": {
+   "patienceFactor": 1.2,
+   "tipFactor": 1.2,
+   "strictness": 0.8
+  },
+  "excitedChild": {
+   "patienceFactor": 1.0,
+   "tipFactor": 0.9,
+   "strictness": 0.6
+  },
+  "regular": {
+   "patienceFactor": 1.1,
+   "tipFactor": 1.1,
+   "strictness": 1.0
+  },
+  "vip": {
+   "patienceFactor": 1.0,
+   "tipFactor": 2.0,
+   "strictness": 1.15
+  },
+  "difficult": {
+   "patienceFactor": 1.0,
+   "tipFactor": 1.4,
+   "strictness": 1.3
+  }
+ },
+ "customers": [
+  {
+   "id": "hazel",
+   "name": "Hazel",
+   "species": "rabbit",
+   "personality": "friendly",
+   "unlockLevel": 1,
+   "greeting": "Hello! It smells lovely in here.",
+   "thanks": "Oh, that is perfect!",
+   "notQuite": "Not quite what I asked, but thank you!"
+  },
+  {
+   "id": "fern",
+   "name": "Fern",
+   "species": "frog",
+   "personality": "patient",
+   "unlockLevel": 1,
+   "greeting": "No hurry at all.",
+   "thanks": "Worth every minute.",
+   "notQuite": "Hmm, a little different today."
+  },
+  {
+   "id": "puddle",
+   "name": "Puddle",
+   "species": "duck",
+   "personality": "friendly",
+   "unlockLevel": 3,
+   "greeting": "Pizza day! Best day!",
+   "thanks": "Quack-tastic!",
+   "notQuite": "Oops, close enough!"
+  },
+  {
+   "id": "pip",
+   "name": "Pip",
+   "species": "mouse",
+   "personality": "excitedChild",
+   "unlockLevel": 6,
+   "greeting": "Can I have pizza? Please?",
+   "thanks": "Wow! Wow! Wow!",
+   "notQuite": "It is still pizza!"
+  },
+  {
+   "id": "maple",
+   "name": "Maple",
+   "species": "cat",
+   "personality": "regular",
+   "unlockLevel": 9,
+   "greeting": "My usual spot, please.",
+   "thanks": "Just how I like it.",
+   "notQuite": "You can do better, I know it."
+  },
+  {
+   "id": "truffle",
+   "name": "Truffle",
+   "species": "pig",
+   "personality": "hungry",
+   "unlockLevel": 14,
+   "greeting": "My tummy is rumbling!",
+   "thanks": "Delicious! All gone!",
+   "notQuite": "I will still eat it."
+  },
+  {
+   "id": "rusty",
+   "name": "Rusty",
+   "species": "fox",
+   "personality": "hungry",
+   "unlockLevel": 22,
+   "greeting": "I ran all the way here!",
+   "thanks": "That hit the spot!",
+   "notQuite": "Something is missing…"
+  },
+  {
+   "id": "quill",
+   "name": "Quill",
+   "species": "owl",
+   "personality": "difficult",
+   "unlockLevel": 34,
+   "greeting": "I have a very exact order.",
+   "thanks": "Precisely correct. Bravo.",
+   "notQuite": "I did write it all down."
+  },
+  {
+   "id": "lotus",
+   "name": "Lotus",
+   "species": "panda",
+   "personality": "vip",
+   "unlockLevel": 45,
+   "greeting": "I have heard about this place.",
+   "thanks": "Magnificent!",
+   "notQuite": "I expected a touch more care."
+  },
+  {
+   "id": "monty",
+   "name": "Monty",
+   "species": "badger",
+   "personality": "vip",
+   "unlockLevel": 60,
+   "greeting": "A table and your finest, please.",
+   "thanks": "Splendid. Simply splendid.",
+   "notQuite": "Not your finest, I fear."
+  }
+ ]
+}

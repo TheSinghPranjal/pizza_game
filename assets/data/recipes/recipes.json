@@ -1,0 +1,665 @@
+[
+ {
+  "id": "classic_cheese",
+  "name": "Classic Cheese",
+  "unlockLevel": 1,
+  "sauce": "tomato_sauce",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": []
+ },
+ {
+  "id": "margherita",
+  "name": "Margherita",
+  "unlockLevel": 4,
+  "sauce": "tomato_sauce",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": [
+   {
+    "id": "tomato",
+    "count": 4,
+    "half": "whole"
+   },
+   {
+    "id": "basil",
+    "count": 3,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "pepperoni",
+  "name": "Pepperoni",
+  "unlockLevel": 11,
+  "sauce": "tomato_sauce",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": [
+   {
+    "id": "pepperoni",
+    "count": 6,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "mushroom",
+  "name": "Mushroom",
+  "unlockLevel": 13,
+  "sauce": "tomato_sauce",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": [
+   {
+    "id": "mushroom",
+    "count": 6,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "pepperoni_mushroom",
+  "name": "Pepperoni & Mushroom",
+  "unlockLevel": 14,
+  "sauce": "tomato_sauce",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": [
+   {
+    "id": "pepperoni",
+    "count": 4,
+    "half": "whole"
+   },
+   {
+    "id": "mushroom",
+    "count": 4,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "onion_lover",
+  "name": "Onion Lover",
+  "unlockLevel": 16,
+  "sauce": "tomato_sauce",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": [
+   {
+    "id": "onion",
+    "count": 5,
+    "half": "whole"
+   },
+   {
+    "id": "basil",
+    "count": 2,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "cottage_garden",
+  "name": "Cottage Garden",
+  "unlockLevel": 17,
+  "sauce": "tomato_sauce",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": [
+   {
+    "id": "mushroom",
+    "count": 3,
+    "half": "whole"
+   },
+   {
+    "id": "onion",
+    "count": 3,
+    "half": "whole"
+   },
+   {
+    "id": "tomato",
+    "count": 3,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "capsicum_crunch",
+  "name": "Capsicum Crunch",
+  "unlockLevel": 21,
+  "sauce": "tomato_sauce",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": [
+   {
+    "id": "capsicum",
+    "count": 5,
+    "half": "whole"
+   },
+   {
+    "id": "onion",
+    "count": 3,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "veggie_delight",
+  "name": "Veggie Delight",
+  "unlockLevel": 23,
+  "sauce": "tomato_sauce",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": [
+   {
+    "id": "capsicum",
+    "count": 3,
+    "half": "whole"
+   },
+   {
+    "id": "olive",
+    "count": 4,
+    "half": "whole"
+   },
+   {
+    "id": "onion",
+    "count": 3,
+    "half": "whole"
+   },
+   {
+    "id": "mushroom",
+    "count": 3,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "sweetcorn_sunny",
+  "name": "Sunny Sweetcorn",
+  "unlockLevel": 26,
+  "sauce": "tomato_sauce",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": [
+   {
+    "id": "corn",
+    "count": 4,
+    "half": "whole"
+   },
+   {
+    "id": "capsicum",
+    "count": 3,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "ham_mushroom",
+  "name": "Ham & Mushroom",
+  "unlockLevel": 29,
+  "sauce": "tomato_sauce",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": [
+   {
+    "id": "ham",
+    "count": 4,
+    "half": "whole"
+   },
+   {
+    "id": "mushroom",
+    "count": 4,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "hawaiian",
+  "name": "Hawaiian",
+  "unlockLevel": 32,
+  "sauce": "tomato_sauce",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": [
+   {
+    "id": "ham",
+    "count": 4,
+    "half": "whole"
+   },
+   {
+    "id": "pineapple",
+    "count": 4,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "pesto_garden",
+  "name": "Pesto Garden",
+  "unlockLevel": 36,
+  "sauce": "pesto",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": [
+   {
+    "id": "tomato",
+    "count": 4,
+    "half": "whole"
+   },
+   {
+    "id": "olive",
+    "count": 3,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "green_meadow",
+  "name": "Green Meadow",
+  "unlockLevel": 38,
+  "sauce": "pesto",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": [
+   {
+    "id": "spinach",
+    "count": 4,
+    "half": "whole"
+   },
+   {
+    "id": "mushroom",
+    "count": 3,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "white_mushroom",
+  "name": "Creamy Mushroom",
+  "unlockLevel": 41,
+  "sauce": "white_sauce",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": [
+   {
+    "id": "mushroom",
+    "count": 5,
+    "half": "whole"
+   },
+   {
+    "id": "spinach",
+    "count": 3,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "cheesy_duo",
+  "name": "Cheesy Duo",
+  "unlockLevel": 44,
+  "sauce": "tomato_sauce",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": [
+   {
+    "id": "cheddar",
+    "count": 3,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "bbq_chicken",
+  "name": "BBQ Chicken",
+  "unlockLevel": 48,
+  "sauce": "bbq",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": [
+   {
+    "id": "chicken",
+    "count": 4,
+    "half": "whole"
+   },
+   {
+    "id": "onion",
+    "count": 3,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "spicy_veg",
+  "name": "Spicy Veg",
+  "unlockLevel": 52,
+  "sauce": "tomato_sauce",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": [
+   {
+    "id": "jalapeno",
+    "count": 4,
+    "half": "whole"
+   },
+   {
+    "id": "capsicum",
+    "count": 3,
+    "half": "whole"
+   },
+   {
+    "id": "onion",
+    "count": 3,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "bacon_corn",
+  "name": "Bacon & Corn",
+  "unlockLevel": 55,
+  "sauce": "white_sauce",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": [
+   {
+    "id": "bacon",
+    "count": 4,
+    "half": "whole"
+   },
+   {
+    "id": "corn",
+    "count": 3,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "sausage_feast",
+  "name": "Sausage Feast",
+  "unlockLevel": 61,
+  "sauce": "tomato_sauce",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": [
+   {
+    "id": "sausage",
+    "count": 4,
+    "half": "whole"
+   },
+   {
+    "id": "pepperoni",
+    "count": 3,
+    "half": "whole"
+   },
+   {
+    "id": "onion",
+    "count": 2,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "supreme",
+  "name": "Supreme",
+  "unlockLevel": 62,
+  "sauce": "tomato_sauce",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": [
+   {
+    "id": "pepperoni",
+    "count": 3,
+    "half": "whole"
+   },
+   {
+    "id": "sausage",
+    "count": 3,
+    "half": "whole"
+   },
+   {
+    "id": "mushroom",
+    "count": 3,
+    "half": "whole"
+   },
+   {
+    "id": "onion",
+    "count": 2,
+    "half": "whole"
+   },
+   {
+    "id": "capsicum",
+    "count": 2,
+    "half": "whole"
+   },
+   {
+    "id": "olive",
+    "count": 3,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "four_cheese",
+  "name": "Four Cheese",
+  "unlockLevel": 67,
+  "sauce": "white_sauce",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": [
+   {
+    "id": "cheddar",
+    "count": 2,
+    "half": "whole"
+   },
+   {
+    "id": "parmesan",
+    "count": 2,
+    "half": "whole"
+   },
+   {
+    "id": "blue_cheese",
+    "count": 2,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "seaside",
+  "name": "Seaside",
+  "unlockLevel": 71,
+  "sauce": "white_sauce",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 0,
+  "toppings": [
+   {
+    "id": "shrimp",
+    "count": 5,
+    "half": "whole"
+   },
+   {
+    "id": "basil",
+    "count": 3,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "forest_feast",
+  "name": "Forest Feast",
+  "unlockLevel": 38,
+  "sauce": "pesto",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 1,
+  "toppings": [
+   {
+    "id": "mushroom",
+    "count": 4,
+    "half": "whole"
+   },
+   {
+    "id": "olive",
+    "count": 3,
+    "half": "whole"
+   },
+   {
+    "id": "spinach",
+    "count": 3,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "smoky_bear",
+  "name": "Smoky Bear",
+  "unlockLevel": 55,
+  "sauce": "bbq",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 2,
+  "toppings": [
+   {
+    "id": "bacon",
+    "count": 4,
+    "half": "whole"
+   },
+   {
+    "id": "corn",
+    "count": 3,
+    "half": "whole"
+   },
+   {
+    "id": "cheddar",
+    "count": 2,
+    "half": "whole"
+   }
+  ]
+ },
+ {
+  "id": "harbour_fire",
+  "name": "Harbour Fire",
+  "unlockLevel": 71,
+  "sauce": "tomato_sauce",
+  "cheese": "mozzarella",
+  "size": "medium",
+  "crust": "regular",
+  "bake": "perfect",
+  "sliceCount": 6,
+  "signature": 3,
+  "toppings": [
+   {
+    "id": "shrimp",
+    "count": 4,
+    "half": "whole"
+   },
+   {
+    "id": "jalapeno",
+    "count": 3,
+    "half": "whole"
+   },
+   {
+    "id": "parmesan",
+    "count": 2,
+    "half": "whole"
+   }
+  ]
+ }
+]
