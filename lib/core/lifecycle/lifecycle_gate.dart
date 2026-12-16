@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -29,6 +31,7 @@ class _LifecycleGateState extends ConsumerState<LifecycleGate> {
   void _back() {
     ref.read(audioProvider).setBackgrounded(false);
     ref.read(gameProvider.notifier).wake();
+    unawaited(ref.read(updateProvider.notifier).check());
   }
 
   @override

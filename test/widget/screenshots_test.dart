@@ -3,19 +3,37 @@ library;
 
 import 'dart:io';
 
+import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:pizza_game/app/providers.dart';
 import 'package:pizza_game/app/router.dart';
 import 'package:pizza_game/features/restaurant/presentation/kitchen_shared.dart';
 import 'package:pizza_game/features/ingredients/domain/ingredient.dart';
+import 'package:pizza_game/features/update/domain/update_rule.dart';
 
 import '../support/app_harness.dart';
 import '../support/harness.dart' as h;
 
 /// Renders screens to PNG for visual review: SHOTS=/some/dir flutter test --tags shots
+/// Add LOOK=dark for the night colours.
 void main() {
   final dir = Platform.environment['SHOTS'];
   final skip = dir == null;
+  if (Platform.environment['LOOK'] == 'dark') {
+    setUp(() => TestWidgetsFlutterBinding.instance.platformDispatcher.platformBrightnessTestValue = Brightness.dark);
+  }
+
+  testWidgets('settings and update', skip: skip, (t) async {
+    final app = await launch(t);
+    await t.tap(find.bySemanticsLabel('Settings'));
+    await app.settle();
+    await app.snap('$dir/settings.png');
+    await app.close();
+    const rule = UpdateRule(minVersion: '9.0.0', storeUrl: 'https://example.com/app');
+    final old = await launch(t, overrides: [updateProvider.overrideWith(() => _Blocked(rule))]);
+    await old.snap('$dir/update.png');
+    await old.close();
+  });
 
   testWidgets('menus', skip: skip, (t) async {
     final app = await launch(t, progress: veteran(24));
@@ -121,4 +139,11 @@ void main() {
       await app.close();
     });
   }
+}
+
+class _Blocked extends UpdateNotifier {
+  _Blocked(this.rule);
+  final UpdateRule rule;
+  @override
+  UpdateRule build() => rule;
 }

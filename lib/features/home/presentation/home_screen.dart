@@ -74,7 +74,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  Text('You have a day in progress', style: Type.title(60, color: Palette.tomato)),
+                  Text('You have a day in progress', style: Type.title(60, color: context.skin.tomato)),
                   Text('Starting something new will close it.', style: Type.body(36)),
                   const SizedBox(height: 34),
                   Row(
@@ -242,7 +242,7 @@ class _TimeSetupState extends State<_TimeSetup> {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Text('Time Challenge', style: Type.title(72, color: Palette.tomato)),
+            Text('Time Challenge', style: Type.title(72, color: context.skin.tomato)),
             const SizedBox(height: 14),
             Row(
               mainAxisAlignment: MainAxisAlignment.center,

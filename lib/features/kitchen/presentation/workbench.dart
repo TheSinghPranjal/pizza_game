@@ -87,7 +87,7 @@ class _StationTab extends StatelessWidget {
                       : TaskRing(task: t, size: 88, child: ready ? const GameIcon('check', size: 56) : RawIcon(t.ingredientId!, size: 56)),
                 ),
               ),
-              Text(name, style: Type.title(28, color: selected ? Palette.tomato : Palette.ink)),
+              Text(name, style: Type.title(28, color: selected ? context.skin.tomato : null)),
             ],
           ),
         ),
@@ -202,10 +202,10 @@ class RawCrate extends ConsumerWidget {
                   ? Row(
                       children: [
                         if (cost > 0) const GameIcon('coin', size: 26),
-                        Text(cost > 0 && view.session.purse >= cost ? ' $cost' : 'Free', style: Type.title(26)),
+                        Text(cost > 0 && view.session.purse >= cost ? ' $cost' : 'Free', style: Type.title(26, color: Palette.ink)),
                       ],
                     )
-                  : Text('$n left', style: Type.body(24)),
+                  : Text('$n left', style: Type.body(24, color: Palette.ink)),
             ),
           ],
         ),
@@ -929,7 +929,7 @@ class _DoughHeader extends ConsumerWidget {
                         ),
                       ),
                       const SizedBox(height: 6),
-                      Text(c.name, style: Type.body(25)),
+                      Text(c.name, style: Type.body(25, color: Palette.ink)),
                     ],
                   ),
                 ),

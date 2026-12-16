@@ -16,6 +16,8 @@ import '../features/restaurant/domain/game_event.dart';
 import '../features/restaurant/domain/game_session.dart';
 import '../features/restaurant/domain/restaurant_game_controller.dart';
 import '../features/settings/domain/game_settings.dart';
+import '../features/update/data/update_source.dart';
+import '../features/update/domain/update_rule.dart';
 import '../features/upgrades/domain/upgrade.dart';
 
 /// Overridden in `main` once loaded.
@@ -45,6 +47,45 @@ class SettingsNotifier extends Notifier<GameSettings> {
     state = s;
     _apply(s);
     unawaited(ref.read(saveProvider).saveSettings(s));
+  }
+}
+
+/// Null when no update address is configured.
+final updateSourceProvider = Provider<UpdateSource?>((_) => null);
+
+/// The rule this version breaks, or null while it may run.
+final updateProvider = NotifierProvider<UpdateNotifier, UpdateRule?>(UpdateNotifier.new);
+
+class UpdateNotifier extends Notifier<UpdateRule?> {
+  static const _every = Duration(minutes: 10);
+  DateTime? _checkedAt;
+  bool _busy = false;
+
+  @override
+  UpdateRule? build() {
+    unawaited(Future(check));
+    return null;
+  }
+
+  /// Runs at launch and on return to the app. Offline or on any failure the last known rule stands,
+  /// and with none the game simply opens.
+  Future<void> check() async {
+    final source = ref.read(updateSourceProvider), at = _checkedAt;
+    if (source == null || _busy || (state == null && at != null && DateTime.now().difference(at) < _every)) return;
+    _busy = true;
+    try {
+      final save = ref.read(saveProvider), version = await source.installedVersion();
+      void apply(UpdateRule? r) => state = r != null && r.blocks(version) ? r : null;
+      apply(save.loadUpdateRule());
+      final rule = await source.fetch();
+      _checkedAt = DateTime.now();
+      apply(rule);
+      await save.saveUpdateRule(rule);
+    } catch (e) {
+      debugPrint('Update check skipped: $e');
+    } finally {
+      _busy = false;
+    }
   }
 }
 

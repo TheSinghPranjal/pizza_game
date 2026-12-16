@@ -56,7 +56,7 @@ class ResultPanel extends ConsumerWidget {
                       mainAxisSize: MainAxisSize.min,
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(good ? (r.stars == 3 ? 'What a day!' : 'Well done, chef!') : 'So close!', style: Type.title(84, color: Palette.tomato)),
+                        Text(good ? (r.stars == 3 ? 'What a day!' : 'Well done, chef!') : 'So close!', style: Type.title(84, color: context.skin.tomato)),
                         if (starred) StarRow(r.stars, size: 110),
                         if (!good) Text('A little more practice and this day is yours.', style: Type.body(34)),
                         const SizedBox(height: 12),

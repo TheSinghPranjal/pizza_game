@@ -31,7 +31,7 @@ class StatusBar extends ConsumerWidget {
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(s.mode == GameMode.story ? 'Day ${l.number}' : l.name, style: Type.title(38, color: Palette.tomato)),
+              Text(s.mode == GameMode.story ? 'Day ${l.number}' : l.name, style: Type.title(38, color: context.skin.tomato)),
               if (s.mode == GameMode.story) Text(l.name, style: Type.body(23)),
             ],
           ),

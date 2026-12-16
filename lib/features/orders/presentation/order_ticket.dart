@@ -27,7 +27,7 @@ class OrderTicket extends ConsumerWidget {
           child: Text(
             view?.session.openOrders.isEmpty ?? true ? 'Guests are on their way…' : 'Tap a guest to take the order',
             textAlign: TextAlign.center,
-            style: Type.body(32, color: Palette.inkSoft),
+            style: Type.body(32, color: context.skin.inkSoft),
           ),
         ),
       );
@@ -48,7 +48,7 @@ class OrderTicket extends ConsumerWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Text('#${o.orderNumber} ${c.customer(s.customerId).name}', maxLines: 1, style: Type.body(27, color: Palette.inkSoft)),
+                Text('#${o.orderNumber} ${c.customer(s.customerId).name}', maxLines: 1, style: Type.body(27, color: context.skin.inkSoft)),
                 Text(
                   s.isFree
                       ? 'Surprise me!'
@@ -56,7 +56,7 @@ class OrderTicket extends ConsumerWidget {
                       ? 'Half & Half'
                       : recipe.name,
                   maxLines: 2,
-                  style: Type.title(38, color: Palette.tomato),
+                  style: Type.title(38, color: context.skin.tomato),
                 ),
                 if (s.isFree)
                   Padding(
@@ -90,14 +90,14 @@ class OrderTicket extends ConsumerWidget {
                     Container(
                       margin: const EdgeInsets.only(top: 8),
                       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
-                      decoration: BoxDecoration(color: Palette.cheese.withValues(alpha: .45), borderRadius: BorderRadius.circular(14)),
-                      child: Text(s.note, style: Type.body(25, bold: true)),
+                      decoration: BoxDecoration(color: Color.lerp(Palette.cream, Palette.cheese, .45), borderRadius: BorderRadius.circular(14)),
+                      child: Text(s.note, style: Type.body(25, bold: true, color: Palette.ink)),
                     ),
                 ],
                 if (p != null && p.stage == PizzaStage.baking)
                   Padding(
                     padding: const EdgeInsets.only(top: 8),
-                    child: Text('In the oven now', style: Type.body(26, color: Palette.basil)),
+                    child: Text('In the oven now', style: Type.body(26, color: context.skin.basil)),
                   ),
               ],
             ),
@@ -114,7 +114,7 @@ class _Rule extends StatelessWidget {
   Widget build(BuildContext context) => Container(
     margin: const EdgeInsets.symmetric(vertical: 7),
     height: 3,
-    decoration: BoxDecoration(color: Palette.ink.withValues(alpha: .25), borderRadius: BorderRadius.circular(2)),
+    decoration: BoxDecoration(color: context.skin.text.withValues(alpha: .25), borderRadius: BorderRadius.circular(2)),
   );
 }
 
@@ -136,7 +136,7 @@ class _Fact extends StatelessWidget {
           color: const Color(0xFFF1CF92),
           border: Border.all(color: Palette.ink, width: 3),
         ),
-        child: Text(label[0].toUpperCase(), style: Type.title(28)),
+        child: Text(label[0].toUpperCase(), style: Type.title(28, color: Palette.ink)),
       ),
       const SizedBox(width: 8),
       Expanded(child: FitText(trailing.isEmpty ? '${label[0].toUpperCase()}${label.substring(1)}' : trailing, style: Type.body(27))),
@@ -165,7 +165,7 @@ class _Line extends StatelessWidget {
           picture,
           const SizedBox(width: 6),
           Expanded(
-            child: FitText(text, style: Type.body(25, color: ok ? Palette.inkSoft : Palette.ink)),
+            child: FitText(text, style: Type.body(25, color: ok ? context.skin.inkSoft : null)),
           ),
           if (half != PizzaHalf.whole)
             Padding(
@@ -177,7 +177,7 @@ class _Line extends StatelessWidget {
           else if (ok && !over)
             const GameIcon('check', size: 34)
           else if (want != null)
-            Text(have == 0 ? '×$want' : '$have/$want', style: Type.title(29, color: over ? Palette.tomato : Palette.ink))
+            Text(have == 0 ? '×$want' : '$have/$want', style: Type.title(29, color: over ? context.skin.tomato : null))
           else
             const SizedBox(width: 34),
         ],

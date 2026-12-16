@@ -10,6 +10,7 @@ import 'app/providers.dart';
 import 'core/audio/audio_service.dart';
 import 'features/ingredients/data/asset_catalog_repository.dart';
 import 'features/restaurant/data/save_game_manager.dart';
+import 'features/update/data/update_source.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -26,6 +27,7 @@ Future<void> main() async {
         catalogProvider.overrideWithValue(catalog),
         saveProvider.overrideWithValue(SaveGameManager(store)),
         audioProvider.overrideWithValue(DeviceAudio()),
+        if (updateConfigUrl.isNotEmpty) updateSourceProvider.overrideWithValue(const WebUpdateSource(updateConfigUrl)),
       ],
       child: const PizzaShopApp(),
     ),

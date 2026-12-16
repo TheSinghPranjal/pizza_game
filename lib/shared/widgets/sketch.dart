@@ -11,7 +11,14 @@ class GameIcon extends StatelessWidget {
   final double size;
 
   @override
-  Widget build(BuildContext context) => Image.asset('assets/images/icons/$name.webp', width: size, height: size, excludeFromSemantics: true);
+  Widget build(BuildContext context) => Image.asset(
+    'assets/images/icons/$name.webp',
+    width: size,
+    height: size,
+    color: name == 'star_empty' ? context.skin.emptyStar : null,
+    colorBlendMode: BlendMode.modulate,
+    excludeFromSemantics: true,
+  );
 }
 
 class RawIcon extends StatelessWidget {
@@ -63,7 +70,11 @@ class SketchPanel extends StatelessWidget {
     slice: kind.slice,
     scale: scale,
     opacity: opacity,
-    child: Padding(padding: padding, child: child),
+    filter: kind == PanelKind.wood ? context.skin.wood : context.skin.paper,
+    child: DefaultTextStyle.merge(
+      style: TextStyle(color: context.skin.text),
+      child: Padding(padding: padding, child: child),
+    ),
   );
 }
 

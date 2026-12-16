@@ -131,8 +131,8 @@ class _Hello extends StatelessWidget {
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
         const Flexible(child: GameIcon('bell', size: 72)),
-        Text('Order!', style: Type.title(36, color: Palette.tomato)),
-        if (guest.personality.type == PersonalityType.vip) Text('VIP', style: Type.title(28, color: Palette.basil)),
+        Text('Order!', style: Type.title(36, color: context.skin.tomato)),
+        if (guest.personality.type == PersonalityType.vip) Text('VIP', style: Type.title(28, color: context.skin.basil)),
       ],
     ),
   );
@@ -165,7 +165,7 @@ class _Goodbye extends StatelessWidget {
               mainAxisSize: MainAxisSize.min,
               children: [
                 const GameIcon('coin', size: 44),
-                Text(' +${order.earned}', style: Type.title(38, color: Palette.basil)),
+                Text(' +${order.earned}', style: Type.title(38, color: context.skin.basil)),
               ],
             ),
         ],
@@ -200,10 +200,10 @@ class _MiniOrder extends ConsumerWidget {
                 borderRadius: BorderRadius.circular(18),
                 border: Border.all(color: Palette.ink, width: 3),
               ),
-              child: Text('#${order.orderNumber}', style: Type.title(30)),
+              child: Text('#${order.orderNumber}', style: Type.title(30, color: Palette.ink)),
             ),
             const Spacer(),
-            Text(s.isFree ? '' : s.size.name[0].toUpperCase(), style: Type.title(34, color: Palette.tomato)),
+            Text(s.isFree ? '' : s.size.name[0].toUpperCase(), style: Type.title(34, color: context.skin.tomato)),
           ],
         ),
         Expanded(

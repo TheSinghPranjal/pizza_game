@@ -74,7 +74,7 @@ class AppUnderTest {
   }
 }
 
-Future<AppUnderTest> launch(WidgetTester tester, {Size size = phoneWide, PlayerProgress? progress, MemoryStore? store}) async {
+Future<AppUnderTest> launch(WidgetTester tester, {Size size = phoneWide, PlayerProgress? progress, MemoryStore? store, List<Override> overrides = const []}) async {
   tester.view
     ..physicalSize = size * 2
     ..devicePixelRatio = 2;
@@ -84,7 +84,7 @@ Future<AppUnderTest> launch(WidgetTester tester, {Size size = phoneWide, PlayerP
   await tester.runAsync(() async {
     await loadFonts();
     if (progress != null) await save.saveProgress(progress);
-    container = ProviderContainer(overrides: [catalogProvider.overrideWithValue(await loadCatalog()), saveProvider.overrideWithValue(save)]);
+    container = ProviderContainer(overrides: [catalogProvider.overrideWithValue(await loadCatalog()), saveProvider.overrideWithValue(save), ...overrides]);
   });
   addTearDown(container.dispose);
   await tester.pumpWidget(

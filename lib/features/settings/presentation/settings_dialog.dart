@@ -5,6 +5,7 @@ import '../../../app/providers.dart';
 import '../../../app/theme.dart';
 import '../../../shared/widgets/sketch.dart';
 import '../../../shared/widgets/stage.dart';
+import '../domain/game_settings.dart';
 
 Future<void> showSettings(BuildContext context) => showStageDialog(context, builder: (_) => const _SettingsDialog());
 
@@ -34,7 +35,7 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Text('Settings', style: Type.title(76, color: Palette.tomato)),
+            Text('Settings', style: Type.title(76, color: context.skin.tomato)),
             const SizedBox(height: 26),
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -42,6 +43,7 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
                 toggle('sound', 'Sounds', s.sound, () => n.update(s.copyWith(sound: !s.sound))),
                 toggle('music', 'Music', s.music, () => n.update(s.copyWith(music: !s.music))),
                 toggle('hand', 'Buzz', s.haptics, () => n.update(s.copyWith(haptics: !s.haptics))),
+                _LookButton(look: s.look, onTap: () => n.update(s.copyWith(look: s.look.next))),
               ],
             ),
             const SizedBox(height: 40),
@@ -70,6 +72,30 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
           ],
         ),
       ),
+    );
+  }
+}
+
+/// Steps through auto, light and dark.
+class _LookButton extends StatelessWidget {
+  const _LookButton({required this.look, required this.onTap});
+  final Look look;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final name = switch (look) {
+      Look.auto => 'Auto colours',
+      Look.light => 'Light mode',
+      Look.dark => 'Dark mode',
+    };
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    return Column(
+      children: [
+        RoundButton(icon: dark ? 'moon' : 'sun', label: name, color: look == Look.auto ? 'cream' : 'yellow', size: 150, onTap: onTap),
+        const SizedBox(height: 8),
+        Text(name, style: Type.body(34)),
+      ],
     );
   }
 }

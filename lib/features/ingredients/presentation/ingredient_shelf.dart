@@ -101,7 +101,7 @@ class _Bowl extends ConsumerWidget {
                 right: 4,
                 child: DecoratedBox(
                   decoration: BoxDecoration(
-                    color: selected ? Palette.cheese.withValues(alpha: .85) : Palette.cream.withValues(alpha: .45),
+                    color: selected ? Palette.cheese.withValues(alpha: .85) : Palette.cream.withValues(alpha: context.skin.neededBowl),
                     borderRadius: BorderRadius.circular(26),
                     border: selected ? Border.all(color: Palette.ink, width: 4) : null,
                   ),
@@ -115,7 +115,7 @@ class _Bowl extends ConsumerWidget {
               bottom: 8,
               left: 6,
               right: 6,
-              child: FitText(item.name, alignment: Alignment.center, style: Type.body(24)),
+              child: FitText(item.name, alignment: Alignment.center, style: Type.body(24, color: selected || needed ? Palette.ink : null)),
             ),
             Positioned(
               right: 4,

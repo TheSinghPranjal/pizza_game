@@ -105,6 +105,7 @@ lib/
     progression/  data (levels), domain, presentation (map, results)
     upgrades/     domain, presentation
     settings/     domain, presentation
+    update/       domain (rule), data (source), presentation (gate)
   shared/         widgets
 assets/           images, audio, fonts, data
 tool/             asset, audio and level generators (Python)
@@ -134,10 +135,11 @@ Runtime entities convert to and from JSON by hand, so there is no code generatio
 | Interface | Methods | Implementation |
 |---|---|---|
 | `CatalogRepository` | `load() → GameCatalog` | `AssetCatalogRepository` |
+| `UpdateSource` | `fetch() → UpdateRule?`, `installedVersion` | `WebUpdateSource` |
 | `KeyValueStore` | `read`, `write`, `delete` | `HiveStore`, `MemoryStore` (tests) |
 
-`SaveGameManager` sits on `KeyValueStore` and owns three documents: `progress`,
-`settings`, `session`. Corrupt or newer-version documents are discarded, never crash.
+`SaveGameManager` sits on `KeyValueStore` and owns four documents: `progress`,
+`settings`, `session`, `update`. Corrupt or newer-version documents are discarded, never crash.
 
 ## 6. Use cases (controller commands)
 
@@ -326,8 +328,20 @@ Animations are cosmetic. No command waits for one.
 ## 16. Sound and haptics
 
 The engine emits `GameEvent`s. `FeedbackDirector` maps each to a sound and haptic and
-respects the settings toggles. Looping sounds are not tied to widgets. Audio failures are swallowed:
+respects the settings toggles. Handling food gives light ticks, at most one every 120 ms. Looping sounds are not tied to widgets. Audio failures are swallowed:
 the game must be playable with no audio device.
+
+### Day and night
+
+`Skin` (`context.skin`) holds every colour that changes; `Palette` never does. Backgrounds and panels
+are the same pictures recoloured while drawing, so there is no second set of art. Text without a colour
+takes its panel's. Text on a light chip, the pizza board or a button must ask for `Palette.ink`.
+
+### Required updates
+
+`UpdateNotifier` checks at launch and on return. `UpdateGate` covers the app when the installed version is
+older than `minVersion`, but never while a kitchen is open. The last rule is stored, so going offline does
+not avoid it. A missing, broken or unreachable file never locks anyone out.
 
 ## 17. Testing strategy
 

@@ -127,7 +127,7 @@ def ui():
     im.alpha_composite(watercolour(layer, 3, .7)); store(im, 'ui/logo')
 
 
-def icons():
+def icons(only=()):
     R, GR, Y, B, C = '#d9543f', '#6f9e5a', '#f3c253', '#8fbfd8', '#fff4dc'
     star = 'M64 12L80 46L116 50L90 76L97 113L64 94L31 113L38 76L12 50L48 46Z'
 
@@ -161,11 +161,14 @@ def icons():
     def bag(a): a.shape('M24 42H104L110 112H18Z', '#e3b87c'); a.line('M44 46Q44 16 64 16T84 46', 7); a.begin('translate(64 80) scale(.36)'); P.pizza_slice(a, 0, 0, 0); a.end()
     def trophy(a): a.line('M34 30Q10 30 16 52Q22 70 42 70M94 30Q118 30 112 52Q106 70 86 70', 7); a.shape('M32 16H96Q98 74 64 80Q30 74 32 16Z', Y); a.shape('M54 78H74L78 100H50Z', Y, 5); a.shape(rect(34, 98, 60, 16, 6), WD, 5)
     def leaf(a): F.leaf(a, 34, 110, 120, 48, 36)
-    table = dict(star=lambda a: a.shape(star, Y), star_empty=lambda a: a.shape(star, '#e6d8bd', shade=.4), coin=coin, pause=pause, play=lambda a: a.shape('M36 18Q30 14 30 24V104Q30 114 38 108L106 70Q112 64 106 58Z', GR),
+    def sun(a): a.line(' '.join(f'M{64 + 44 * math.cos(t):.0f} {64 + 44 * math.sin(t):.0f}L{64 + 54 * math.cos(t):.0f} {64 + 54 * math.sin(t):.0f}' for t in (i * math.pi / 4 for i in range(8))), 9); a.shape(ell(64, 64, 30), Y)
+    def moon(a): a.shape('M76 14C40 10 14 36 16 68C18 98 44 118 74 112C92 108 104 98 110 84C82 92 56 74 56 48C56 34 64 22 76 14Z', Y)
+    table = dict(sun=sun, moon=moon, star=lambda a: a.shape(star, Y), star_empty=lambda a: a.shape(star, '#e6d8bd', shade=.4), coin=coin, pause=pause, play=lambda a: a.shape('M36 18Q30 14 30 24V104Q30 114 38 108L106 70Q112 64 106 58Z', GR),
                  check=check, close=close, undo=undo, trash=trash, wand=wand, settings=gear, lock=lock, cart=cart, sound=sound, music=music, clock=clock, heart=rep, people=paw,
                  upgrade=wrench, home=house, xp=xp, hand=hand, flame=flame, bell=bell, bag=bag, trophy=trophy, relax=leaf, back=lambda a: a.shape('M70 18L18 64L70 110V82H112V46H70Z', C),
                  mood_happy=face('#a9cc84', 'M40 76Q64 102 88 76'), mood_ok=face('#f3c253', 'M42 84H86'), mood_low=face('#ee8b73', 'M42 92Q64 74 86 92', 'M36 42L54 38M92 42L74 38'))
     for k, f in table.items():
+        if only and k not in only: continue
         a = Art(128, 128, 7, 3, 6); f(a); a.save('icons/' + k)
 
 

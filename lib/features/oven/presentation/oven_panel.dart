@@ -41,7 +41,7 @@ class OvenPanel extends ConsumerWidget {
             child: SketchPanel(
               scale: 3,
               padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 8),
-              child: Text('$queue waiting', style: Type.title(28, color: Palette.tomato)),
+              child: Text('$queue waiting', style: Type.title(28, color: context.skin.tomato)),
             ),
           ),
       ],
@@ -175,7 +175,7 @@ class _Baking extends ConsumerWidget {
                 borderRadius: BorderRadius.circular(20),
                 border: Border.all(color: Palette.ink, width: 4),
               ),
-              child: Text('#${o.orderNumber}', style: Type.title(38)),
+              child: Text('#${o.orderNumber}', style: Type.title(38, color: Palette.ink)),
             ),
           ),
           if (ready) const Positioned(right: 0, bottom: 56, child: Pulse(amount: .2, child: GameIcon('bell', size: 70))),

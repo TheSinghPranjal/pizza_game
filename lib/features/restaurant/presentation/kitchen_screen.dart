@@ -212,7 +212,7 @@ class _PausePanel extends ConsumerWidget {
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Text('Kitchen paused', style: Type.title(76, color: Palette.tomato)),
+                Text('Kitchen paused', style: Type.title(76, color: context.skin.tomato)),
                 Text('${l.name}. ${l.focus}', textAlign: TextAlign.center, style: Type.body(34)),
                 const SizedBox(height: 34),
                 Row(

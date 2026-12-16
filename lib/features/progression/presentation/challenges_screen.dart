@@ -61,7 +61,7 @@ class ChallengesScreen extends ConsumerWidget {
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
-                              Text(l.name, maxLines: 1, style: Type.title(48, color: Palette.tomato)),
+                              Text(l.name, maxLines: 1, style: Type.title(48, color: context.skin.tomato)),
                               Expanded(child: Text(l.focus, maxLines: 2, style: Type.body(31))),
                               if (open)
                                 StarRow(p.challengeStars[l.number] ?? 0, size: 56)

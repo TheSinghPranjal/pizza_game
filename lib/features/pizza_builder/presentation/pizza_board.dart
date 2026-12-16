@@ -303,7 +303,7 @@ class _PizzaBoardState extends ConsumerState<PizzaBoard> with SingleTickerProvid
                             color: p.plannedSlices == n ? Palette.cheese : Palette.paper,
                             border: Border.all(color: Palette.ink, width: 4),
                           ),
-                          child: Text('$n', style: Type.title(42)),
+                          child: Text('$n', style: Type.title(42, color: Palette.ink)),
                         ),
                       ),
                     ),
@@ -389,7 +389,7 @@ class _Empty extends ConsumerWidget {
         mainAxisSize: MainAxisSize.min,
         children: [
           const RawIcon('dough', size: 150),
-          Text('Roll a base first', style: Type.title(44)),
+          Text('Roll a base first', style: Type.title(44, color: Palette.ink)),
           const SizedBox(height: 12),
           SketchButton(text: 'Roll dough', icon: 'hand', color: 'yellow', onTap: () => ref.read(stationProvider.notifier).state = StationId.dough),
         ],
@@ -398,7 +398,7 @@ class _Empty extends ConsumerWidget {
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Text('Choose a base', style: Type.title(44)),
+        Text('Choose a base', style: Type.title(44, color: Palette.ink)),
         const SizedBox(height: 10),
         SizedBox(
           width: 560,
@@ -440,8 +440,8 @@ class DoughDisc extends StatelessWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Text(size.name[0].toUpperCase(), style: Type.title(width * .3)),
-            if (crust != CrustType.regular) Text(crust.name, style: Type.body(width * .145)),
+            Text(size.name[0].toUpperCase(), style: Type.title(width * .3, color: Palette.ink)),
+            if (crust != CrustType.regular) Text(crust.name, style: Type.body(width * .145, color: Palette.ink)),
           ],
         ),
       ),
@@ -484,10 +484,10 @@ class _Away extends StatelessWidget {
     mainAxisSize: MainAxisSize.min,
     children: [
       const SpriteLoop('flame', size: 150),
-      Text(pizza.stage == PizzaStage.baking ? 'Baking nicely' : 'Waiting for an oven', style: Type.title(46)),
+      Text(pizza.stage == PizzaStage.baking ? 'Baking nicely' : 'Waiting for an oven', style: Type.title(46, color: Palette.ink)),
       SizedBox(
         width: side * .62,
-        child: Text('Prepare something else, or pick another guest', textAlign: TextAlign.center, style: Type.body(31)),
+        child: Text('Prepare something else, or pick another guest', textAlign: TextAlign.center, style: Type.body(31, color: Palette.ink)),
       ),
     ],
   );

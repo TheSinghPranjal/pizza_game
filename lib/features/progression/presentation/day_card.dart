@@ -42,15 +42,15 @@ class DayCard extends ConsumerWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(challenge ? 'Special challenge' : 'Day ${l.number}', style: Type.title(46, color: Palette.basil)),
-                      Text(l.name, maxLines: 1, style: Type.title(78, color: Palette.tomato)),
+                      Text(challenge ? 'Special challenge' : 'Day ${l.number}', style: Type.title(46, color: context.skin.basil)),
+                      Text(l.name, maxLines: 1, style: Type.title(78, color: context.skin.tomato)),
                     ],
                   ),
                 ),
                 StarRow(stars, size: 84),
               ],
             ),
-            Text(l.focus, style: Type.body(36, color: Palette.inkSoft)),
+            Text(l.focus, style: Type.body(36, color: context.skin.inkSoft)),
             const SizedBox(height: 18),
             Row(
               crossAxisAlignment: CrossAxisAlignment.start,

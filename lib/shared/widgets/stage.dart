@@ -2,6 +2,8 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 
+import '../../app/theme.dart';
+
 /// Lays its child out on a logical stage of at least 1920 × 1080 and scales it to fit.
 /// Wider screens get extra width and squarer ones extra height; nothing is stretched.
 class Stage extends StatelessWidget {
@@ -17,7 +19,15 @@ class Stage extends StatelessWidget {
   Widget build(BuildContext context) => Stack(
     fit: StackFit.expand,
     children: [
-      Image.asset('assets/images/background/$background.webp', fit: BoxFit.cover, alignment: alignment, excludeFromSemantics: true, gaplessPlayback: true),
+      Image.asset(
+        'assets/images/background/$background.webp',
+        fit: BoxFit.cover,
+        alignment: alignment,
+        color: context.skin.scenery,
+        colorBlendMode: BlendMode.modulate,
+        excludeFromSemantics: true,
+        gaplessPlayback: true,
+      ),
       SafeArea(
         minimum: const EdgeInsets.symmetric(horizontal: 4, vertical: 2),
         child: LayoutBuilder(

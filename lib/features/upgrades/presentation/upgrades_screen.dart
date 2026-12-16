@@ -111,8 +111,8 @@ class UpgradesScreen extends ConsumerWidget {
                             child: Column(
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
-                                FitText(u.name, style: Type.title(46, color: Palette.tomato)),
-                                FitText(u.text, style: Type.body(28, color: Palette.inkSoft)),
+                                FitText(u.name, style: Type.title(46, color: context.skin.tomato)),
+                                FitText(u.text, style: Type.body(28, color: context.skin.inkSoft)),
                                 const Spacer(),
                                 Row(
                                   children: [
@@ -137,7 +137,7 @@ class UpgradesScreen extends ConsumerWidget {
                                         onTap: afford
                                             ? () {
                                                 ref.read(progressProvider.notifier).buy(u);
-                                                ref.read(audioProvider).play('star');
+                                                ref.read(feedbackProvider).reward();
                                               }
                                             : null,
                                       ),

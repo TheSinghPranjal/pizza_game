@@ -43,7 +43,7 @@ the ID in the JSON data, so paths are derived and never typed by hand.
 | `ingredients/bowls/` | Filled bowl per topping, cheese and sauce; `empty` | 320 × 260 | Yes |
 | `equipment/` | board, peel, chopping board, rolling pin, knife, grater, pot, spoon, pan, oven, oven door, cutter, boxes, delivery crate | 256 to 900 | Yes |
 | `ui/` | 9-slice panels and buttons, logo plate | varies | Yes |
-| `icons/` | 30 interface icons | 128 × 128 | Yes |
+| `icons/` | 33 interface icons | 128 × 128 | Yes |
 | `fx/` | `flame`, `steam` sprite sheets | 8 frames of 128 × 128, one row | Yes |
 
 Transparent images keep at least 4% clear margin, so the pencil wobble is never clipped.

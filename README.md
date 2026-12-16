@@ -1,6 +1,6 @@
 # Pizza Shop: Cook, Prepare, Serve
 
-An offline, landscape pizza restaurant game for iOS and Android, built with Flutter.
+An offline-first, landscape pizza restaurant game for iOS and Android, built with Flutter.
 
 Guests order; you roll dough, cook sauces, grate, chop, build, bake, cut, box and serve. Stations keep working while you do something else.
 
@@ -29,7 +29,7 @@ If a build stops with `No space left on device`, free some disk space. Allow at 
 flutter analyze
 flutter test
 flutter test integration_test/device_test.dart -d DEVICE   # real storage, sound and frame times
-mkdir -p /tmp/shots && SHOTS=/tmp/shots flutter test --tags shots   # renders every screen to PNG
+mkdir -p /tmp/shots && SHOTS=/tmp/shots flutter test --tags shots   # renders every screen to PNG; add LOOK=dark for night
 ```
 
 ## Release
@@ -40,6 +40,25 @@ flutter build ipa --release        # needs your Apple signing identity
 ```
 
 Android release builds are signed with the **debug key**. Add your own signing config in `android/app/build.gradle.kts` before publishing.
+
+### Requiring an update
+
+The update screen is **off** until the build is told where to look. Host a JSON file over HTTPS:
+
+```json
+{
+  "android": {"minVersion": "1.0.0", "storeUrl": "https://play.google.com/store/apps/details?id=com.the_lazy_bear_club.pizza_game"},
+  "ios": {"minVersion": "1.0.0", "storeUrl": "https://apps.apple.com/app/idYOUR_APP_ID"}
+}
+```
+
+and pass its address to every release build:
+
+```sh
+flutter build appbundle --release --dart-define=UPDATE_CONFIG_URL=https://YOUR_SITE/pizza_shop.json
+```
+
+Raise `minVersion` only once that version is live in the store: anyone older is stopped until they update.
 
 ## Where things are
 

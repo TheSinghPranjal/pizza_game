@@ -5,6 +5,7 @@ import 'package:hive_ce/hive.dart';
 import '../../../core/utilities/json.dart';
 import '../../progression/domain/progress_manager.dart';
 import '../../settings/domain/game_settings.dart';
+import '../../update/domain/update_rule.dart';
 import '../domain/game_session.dart';
 
 abstract interface class KeyValueStore {
@@ -40,7 +41,7 @@ class SavedSession {
   final DateTime savedAt;
 }
 
-/// Reads and writes the three save documents. A damaged one is dropped, never fatal.
+/// Reads and writes the save documents. A damaged one is dropped, never fatal.
 class SaveGameManager {
   SaveGameManager(this._store);
 
@@ -71,6 +72,10 @@ class SaveGameManager {
   Future<void> saveSession(GameSession s) => _save('session', s.toJson());
   SavedSession? loadSession() => _load('session', (b, at) => SavedSession(GameSession.fromJson(b), DateTime.fromMillisecondsSinceEpoch(at)));
   Future<void> clearSession() => _store.delete('session');
+
+  /// The last update rule seen, so going offline does not get around it.
+  Future<void> saveUpdateRule(UpdateRule? r) => r == null ? _store.delete('update') : _save('update', r.toJson());
+  UpdateRule? loadUpdateRule() => _load<UpdateRule?>('update', (b, _) => UpdateRule.parse(b));
 
   Future<void> resetAll() async {
     for (final k in const ['progress', 'session']) {
