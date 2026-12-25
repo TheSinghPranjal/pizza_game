@@ -39,7 +39,7 @@ flutter build apk --release        # or: appbundle, for Google Play
 flutter build ipa --release        # needs your Apple signing identity
 ```
 
-Android release builds are signed with the **debug key**. Add your own signing config in `android/app/build.gradle.kts` before publishing.
+Android release builds read `android/key.properties` (`storePassword`, `keyPassword`, `keyAlias`, `storeFile`) and fail if that file is missing. Debug and profile builds do not need it. Do not commit `key.properties` or a keystore. Production uploads go through the manual **Production Deploy** GitHub Actions workflow.
 
 ### Requiring an update
 
