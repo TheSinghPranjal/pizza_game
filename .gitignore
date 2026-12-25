@@ -43,3 +43,8 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Upload signing. CI restores the keystore from secrets; never commit these.
+android/key.properties
+*.jks
+android/app/keystore/
